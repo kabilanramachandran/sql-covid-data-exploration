@@ -1,38 +1,40 @@
 # COVID-19 Global Data Exploration — SQL
 
-## Project Overview
-Exploratory data analysis of global COVID-19 data using MySQL — 
-analysing infection rates, death percentages, and case trends 
-across 12 countries spanning 2020.
+![COVID-19 Global Data Exploration — SQL dashboard](outputs/dashboard.png)
 
-## Business Problem
-Governments and health organisations need data-driven insights 
-on COVID-19 spread, mortality rates, and population impact to 
-inform policy decisions and resource allocation.
+> MySQL exploration of global COVID-19 data: infection rates, death percentages, and country/continent trends for 2020.
 
-## Tools & Skills
-- MySQL — GROUP BY, AGGREGATE FUNCTIONS, CAST, NULLIF
-- Window Functions, CTEs, CREATE VIEW
-- Data Exploration & Business Insight Generation
+## Business problem
+Policy and resource decisions need comparable country-level rates, not just raw case counts.
 
-## Key Business Insights
-- 🇮🇹 Italy had the highest death rate at 14.45% 
-- 🇺🇸 USA had most total cases — 20.2M by end of 2020
-- 🇺🇸 USA monthly cases grew from 188K (Mar) to 20M (Dec) — 107x increase
-- 🇦🇱 Albania had 2.03% infection rate — highest % of population infected
-- High GDP countries (USA $54K, Germany $45K) had lower death rates than Italy despite more cases
-- India managed 1.79% death rate despite 3.5M cases — lowest among major nations
+## Method & tools
+- MySQL: `covid_data_exploration.sq.sql` — GROUP BY aggregates, CAST/NULLIF handling, CTEs, CREATE VIEW (`v_covid_summary`)
+- Query screenshots in repo: `covid_01`–`covid_07` PNGs
+- Dashboard visual above summarises the headline results from the README/query outputs
 
-## Screenshots
-![Death % by Country](covid_01_death_pct.png)
-![Infection Rate](covid_02_infection_rate.png)
-![Deaths by Country](covid_03_deaths_by_country.png)
-![Deaths by Continent](covid_04_deaths_by_continent.png)
-![Global Numbers](covid_05_global_numbers.png)
-![USA Monthly Trend](covid_06_usa_trend.png)
-![Summary View](covid_07_summary_view.png)
+## Key results
+| Finding | Result |
+|---|---|
+| Countries analysed | 12 (2020) |
+| USA total cases | 20.2M by end of 2020 |
+| USA growth | 188K (Mar) → 20M (Dec) |
+| Highest death rate | Italy 14.45% |
+| Highest infection share | Albania 2.03% of population |
+| India death rate | 1.79% |
 
-## Author
-**Kabilan Ramachandran**  
-linkedin.com/in/kabilan-ramachandran  
-github.com/kabilanramachandran
+## How to run
+Load the COVID dataset into MySQL as `covid_data` in a `PortfolioProject` schema, then run `covid_data_exploration.sq.sql` top to bottom.
+
+## Skills shown
+SQL data exploration · aggregate/window analysis · view creation · insight reporting
+
+## Honest limitations
+Raw dataset is not included in this repo (queries + screenshots are). Headline figures are taken from the original query results documented in this repo; re-running requires the source dataset.
+
+## Work with me
+
+I help finance teams and founders with FP&A, dashboards, and automation — the same approach shown in this project, applied to your data.
+
+**Portfolio & services:** https://kabilanramachandran.github.io/
+
+*Kabilan Ramachandran — Finance, AI & Digital Solutions · MSc Business Analysis · CIMA in progress (Management Case Study level)*
