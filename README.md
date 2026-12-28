@@ -1,5 +1,7 @@
 # COVID-19 Global Data Exploration — SQL
 
+> Operations view: what needs attention, at a glance.
+
 ![COVID-19 Global Data Exploration — SQL dashboard](outputs/dashboard.png)
 
 > MySQL exploration of global COVID-19 data: infection rates, death percentages, and country/continent trends for 2020.
